@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.trabalho_aluguel.Retirada_Veiculo">
+   <children>
+      <Text layoutX="25.0" layoutY="151.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Motorista" wrappingWidth="94.0">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Text>
+      <Text layoutX="25.0" layoutY="104.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Veiculo" wrappingWidth="106.0">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Text>
+      <Text layoutX="27.0" layoutY="228.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Data Retirada" wrappingWidth="157.90625">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Text>
+      <DatePicker fx:id="dtRetirada" layoutX="215.0" layoutY="197.0" prefHeight="45.0" prefWidth="218.0" />
+      <Button layoutX="139.0" layoutY="322.0" mnemonicParsing="false" onAction="#limpar" prefHeight="45.0" prefWidth="106.0" text="Limpar" />
+      <Button layoutX="344.0" layoutY="322.0" mnemonicParsing="false" onAction="#gravar" prefHeight="45.0" prefWidth="106.0" text="Gravar" />
+      <Text layoutX="170.0" layoutY="47.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Retirada de Veiculo" wrappingWidth="259.90625">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Text>
+      <ComboBox fx:id="cbMotorista" layoutX="139.0" layoutY="80.0" prefHeight="29.0" prefWidth="139.0" />
+      <ComboBox fx:id="cbVeiculo" layoutX="139.0" layoutY="128.0" prefHeight="29.0" prefWidth="139.0" />
+      <Text layoutX="27.0" layoutY="284.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Data Devolução" wrappingWidth="184.90625">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Text>
+      <DatePicker fx:id="dtDevolucao" layoutX="215.0" layoutY="253.0" prefHeight="45.0" prefWidth="218.0" />
+      <Button layoutX="25.0" layoutY="15.0" mnemonicParsing="false" onAction="#voltar_menu" prefHeight="25.0" prefWidth="66.0" text="&lt;-" />
+   </children>
+</AnchorPane>

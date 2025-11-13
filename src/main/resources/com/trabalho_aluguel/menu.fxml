@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.RadioMenuItem?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.trabalho_aluguel.Menu">
+   <children>
+      <MenuBar layoutX="16.0" layoutY="14.0" prefHeight="25.0" prefWidth="284.0">
+        <menus>
+          <Menu mnemonicParsing="false" text="Motorista">
+            <items>
+              <MenuItem mnemonicParsing="false" onAction="#cadastrar_motorista" text="Cadastro de Motorista" />
+                  <RadioMenuItem mnemonicParsing="false" onAction="#motoristas_registrados" text="Motoristas Cadastrados" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Veículo">
+            <items>
+              <MenuItem mnemonicParsing="false" onAction="#cadastrar_veiculo" text="Cadastro de Veículo" />
+                  <MenuItem mnemonicParsing="false" onAction="#veiculos_registrados" text="Veículo Cadastrados" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Solicitação">
+            <items>
+                  <MenuItem mnemonicParsing="false" onAction="#historico" text="Historico" />
+              <MenuItem mnemonicParsing="false" onAction="#solicitacao" text="Solicitacao" />
+            </items>
+          </Menu>
+            <Menu mnemonicParsing="false" text="Usuário ">
+              <items>
+                <MenuItem mnemonicParsing="false" onAction="#cadastrar_usuario" text="Cadastro de Usuário" />
+                  <MenuItem mnemonicParsing="false" onAction="#usuarios_registrados" text="Usuários Registrados" />
+              </items>
+            </Menu>
+        </menus>
+      </MenuBar>
+      <Button layoutX="480.0" layoutY="341.0" mnemonicParsing="false" onAction="#encerrar_login" prefHeight="45.0" prefWidth="99.0" text="Encerrar Login" />
+   </children>
+</AnchorPane>
